@@ -1,4 +1,4 @@
-# INSERT
+## Inserting a Record
 
 > ## **INSERT** ( table, values, callback, trigger, ignoreExisting )
 
