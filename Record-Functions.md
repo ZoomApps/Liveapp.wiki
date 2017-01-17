@@ -10,8 +10,8 @@
 
 ### Example Usage
 
-    Application.RunNext(function(){  
-      INSERT("Student", {ID: 3, "First Name": "John", "Last Name": "Doe"}, function(rec){
-        //rec will contain the inserted record
-      });
-    },null,null,true);
+``` javascript
+INSERT("Student", {ID: 3, "First Name": "John", "Last Name": "Doe"}, function(rec){
+  //rec will contain the inserted record
+});
+```
